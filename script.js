@@ -25,7 +25,7 @@ const students = [
     },
     {
         id: 4,
-        name: "Rohit V",
+        name: "Rohit Ve",
         age: 22,
         city: "Mumbai",
         course: "JavaScript",
