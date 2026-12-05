@@ -17,7 +17,7 @@ const students = [
     },
     {
         id: 3,
-        name: "Jitendra Verm",
+        name: "Jitendra Verma",
         age: 19,
         city: "Koderma",
         course: "HTML & CSS",
