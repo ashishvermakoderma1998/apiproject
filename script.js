@@ -46,6 +46,15 @@ const students = [
         city: "Bangalore",
         course: "JavaScript",
         marks: 95
+    },
+
+     {
+        id: 7,
+        name: "S",
+        age: 21,
+        city: "Bangalore",
+        course: "JavaScript",
+        marks: 95
     }
 ];
 
