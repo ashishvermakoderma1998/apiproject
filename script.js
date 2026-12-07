@@ -50,7 +50,7 @@ const students = [
 
      {
         id: 7,
-        name: "Sakshi Shar",
+        name: "Sakshi Sharm",
         age: 21,
         city: "Bangalore",
         course: "JavaScript",
