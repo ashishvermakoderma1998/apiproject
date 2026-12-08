@@ -54,7 +54,7 @@ const students = [
         age: 24,
         city: "Bangalore",
         course: "JavaScript",
-        marks: 95
+        marks: 
     }
 ];
 
